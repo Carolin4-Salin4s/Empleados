@@ -9,8 +9,7 @@ public class Padre{
     }
 
     //Metodo del Padre
-    public void mostrarInfo(){
-        System.out.println("Nombre: "+this.nombre);
+    public void calcularSalario(){
         System.out.println("Salario: "+this.salario);
     }
 }
